@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-01T09:30:00+08:00",
+  "dailyReports": {
+    "2026-12-01": {
+      "title": "资本市场快报",
+      "reportType": "briefing",
+      "lastVerifiedAt": "2026-12-01T09:30:00+08:00",
+      "cutoffAt": "2026-12-01T09:30:00+08:00",
+      "backscanRange": {
+        "from": "2026-11-27",
+        "to": "2026-12-01"
+      },
+      "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
+      "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
+      "edition": "09:30早盘快报",
+      "date": "2026-12-01",
+      "subtitle": "港股交易日；未确认公司IPO首挂或新增官方申请/备案事件。",
+      "isTradingDay": true,
+      "metrics": {
+        "hkexNewListings": 0,
+        "apNewCount": 0,
+        "phipCount": 0,
+        "csrcCount": 0,
+        "usChinaIpoCount": 0
+      },
+      "deals": [],
+      "apApplications": [],
+      "regulatoryUpdates": [],
+      "observations": [
+        "12/01为港股交易日。HKEX Newly Listed Securities当期两周页面未列示01/12公司证券首挂；页面仅预告02/12的供股权、股份合并及结构性产品项目，均不构成当日公司IPO首挂。",
+        "HKEX AP-only与AP+PHIP英文JSON均更新至uDate 30/11/2026；按12/01自然日筛选，未见首次AP或PHIP。上周末29/11的Hefei Youibot Robotics PHIP已单独归档。",
+        "证监会境外证券发行官方JSON在11/27—12/01未见目标自然日单家公司备案通知书；SEC EFTS仅检出11/27的B & T Global Holding F-1/A（已归入11/27），12/01无目标表格命中。"
+      ],
+      "officialSourceChecks": [
+        {
+          "source": "HKEX Newly Listed Securities / New Listing Information",
+          "dateRange": "2026-12-01",
+          "sourceUpdatedAt": "2026-12-01",
+          "result": "当期页面无01/12公司IPO首挂；02/12预告项目为供股权、股份合并及结构性产品，未提前计入。"
+        },
+        {
+          "source": "HKEX AP-only English JSON",
+          "dateRange": "2026-12-01",
+          "sourceUpdatedAt": "2026-11-30",
+          "applicantCountPerLanguage": 316,
+          "result": "无12/01新增首次AP；11/27 Alkaidsemi终止公告已在实际自然日归档且不计新增AP。"
+        },
+        {
+          "source": "HKEX AP+PHIP English JSON",
+          "dateRange": "2026-12-01",
+          "sourceUpdatedAt": "2026-11-30",
+          "applicantCountPerLanguage": 19,
+          "result": "无12/01新增PHIP；11/29 Hefei Youibot Robotics首次PHIP已单独归档。"
+        },
+        {
+          "source": "CSRC overseas securities official JSON",
+          "dateRange": "2026-11-27 to 2026-12-01",
+          "sourceUpdatedAt": "2026-11-27",
+          "result": "未见目标自然日单家公司境外发行上市备案通知书。"
+        },
+        {
+          "source": "SEC EDGAR EFTS official full-text search",
+          "dateRange": "2026-11-27 to 2026-12-01",
+          "result": "仅检出11/27的B & T Global Holding Ltd. F-1/A；12/01无目标表格命中。"
+        }
+      ],
+      "pendingVerification": [],
+      "coverageStatus": {
+        "hkexListings": "verified_current_page",
+        "ap": "verified_feed_as_of_2026-11-30",
+        "phip": "verified_feed_as_of_2026-11-30",
+        "csrc": "official_list_checked",
+        "sec": "official_efts_checked"
+      }
+    }
+  },
+  "linkMap": {
+    "HKEX Newly Listed Securities": "https://www.hkex.com.hk/Services/Trading/Securities/Trading-News/Newly-Listed-Securities?sc_lang=en",
+    "HKEX New Listing Information": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+    "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
+    "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
+    "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
+    "SEC EDGAR EFTS 2026-11-27 to 2026-12-01": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-11-27&enddt=2026-12-01&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"
+  }
+}
