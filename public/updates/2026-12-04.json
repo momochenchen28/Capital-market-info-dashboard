@@ -4,74 +4,154 @@
     "2026-12-04": {
       "title": "资本市场快报",
       "reportType": "briefing",
-      "lastVerifiedAt": "2026-12-04T09:30:00+08:00",
-      "cutoffAt": "2026-12-04T09:30:00+08:00",
+      "lastVerifiedAt": "2026-12-07T09:30:00+08:00",
+      "cutoffAt": "2026-12-07T09:30:00+08:00",
       "backscanRange": {
-        "from": "2026-12-02",
-        "to": "2026-12-04"
+        "from": "2026-12-04",
+        "to": "2026-12-07"
       },
       "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
       "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
-      "edition": "09:30早盘快报",
+      "edition": "09:30早盘快报（回扫修正）",
       "date": "2026-12-04",
-      "subtitle": "港股交易日；暂定新挂牌尚未生效，未确认公司IPO首挂或新增官方申请/备案事件。",
+      "subtitle": "港股交易日；回扫补记2份证监会单家公司备案通知书；当日暂定新挂牌未确认首挂。",
       "isTradingDay": true,
       "metrics": {
         "hkexNewListings": 0,
         "apNewCount": 0,
         "phipCount": 0,
-        "csrcCount": 0,
+        "csrcCount": 2,
         "usChinaIpoCount": 0
       },
-      "deals": [],
+      "deals": [
+        {
+          "id": "hefei-kuxin-csrc-20261204",
+          "section": "证监会备案",
+          "type": "境外发行上市及境内未上市股份“全流通”备案通知书",
+          "status": "证监会于12/04发布",
+          "eventType": "csrcFilingNotice",
+          "countInMetrics": true,
+          "company": {
+            "display": "合肥酷芯微电子股份有限公司"
+          },
+          "business": {
+            "summary": "单家公司《境外发行上市及境内未上市股份“全流通”备案通知书》，按既定口径计入。",
+            "source": "中国证监会境外证券发行官方列表"
+          },
+          "ipoDetails": {
+            "offerPrice": "不适用",
+            "offerShares": "拟发行不超过6,268,100股境外上市普通股",
+            "hongKongOffer": "不适用",
+            "internationalOffer": "不适用",
+            "cornerstoneInvestors": "不适用",
+            "listingDate": "待定"
+          },
+          "intermediaries": {
+            "roles": "以公司后续公开文件为准。"
+          },
+          "timeline": [
+            {
+              "date": "2026-12-04",
+              "event": "证监会发布境外发行上市及全流通备案通知书。"
+            }
+          ],
+          "links": [
+            "https://www.csrc.gov.cn/csrc/c105984/c7675186/content.shtml"
+          ]
+        },
+        {
+          "id": "qingdao-tgood-csrc-20261204",
+          "section": "证监会备案",
+          "type": "境外发行上市备案通知书",
+          "status": "证监会于12/04发布",
+          "eventType": "csrcFilingNotice",
+          "countInMetrics": true,
+          "company": {
+            "display": "青岛特锐德电气股份有限公司"
+          },
+          "business": {
+            "summary": "单家公司《境外发行上市备案通知书》，按既定口径计入。",
+            "source": "中国证监会境外证券发行官方列表"
+          },
+          "ipoDetails": {
+            "offerPrice": "不适用",
+            "offerShares": "以备案通知书披露为准",
+            "hongKongOffer": "不适用",
+            "internationalOffer": "不适用",
+            "cornerstoneInvestors": "不适用",
+            "listingDate": "待定"
+          },
+          "intermediaries": {
+            "roles": "以公司后续公开文件为准。"
+          },
+          "timeline": [
+            {
+              "date": "2026-12-04",
+              "event": "证监会发布境外发行上市备案通知书。"
+            }
+          ],
+          "links": [
+            "https://www.csrc.gov.cn/csrc/c105984/c7675182/content.shtml"
+          ]
+        }
+      ],
       "apApplications": [],
-      "regulatoryUpdates": [],
+      "regulatoryUpdates": [
+        {
+          "date": "2026-12-04",
+          "title": "境内企业境外发行证券和上市备案情况表（首次公开发行及全流通）（截至2026年12月4日）",
+          "source": "中国证监会",
+          "countInMetrics": false,
+          "url": "https://www.csrc.gov.cn/csrc/c106251/c7675082/content.shtml"
+        }
+      ],
       "observations": [
-        "12/04为港股交易日。HKEX Newly Listed Securities中MICROINTELLIGEN（03275）标有“*”的暂定新挂牌；其余为股份合并/并行买卖及债券。暂定日并非已确认首挂，未计入。",
-        "HKEX AP-only与AP+PHIP中英文JSON均更新至uDate 04/12/2026（AP 315家、AP+PHIP 18家）；按02/12—04/12自然日检索，未见首次Application Proof或PHIP。",
-        "证监会境外发行上市官方列表最新目标更新仍为11/27；02/12—04/12未见单家公司备案通知书、补充材料公示或备案情况表更新。SEC EDGAR EFTS仅命中马来西亚主体VCI Global的F-1/A，未计入。"
+        "12/04为港股交易日。HKEX Newly Listed Securities中MICROINTELLIGEN（03275）带“*”的暂定新挂牌；其余为股份合并/并行买卖及债券。暂定日并非已确认首挂，未计入。",
+        "HKEX AP-only与AP+PHIP中英文JSON现均更新至uDate 07/12/2026（AP 314家、AP+PHIP 17家）；回扫02/12—07/12，12/04无首次Application Proof或PHIP。",
+        "证监会官方列表于12/04收市后新增合肥酷芯微电子、青岛特锐德电气两份单家公司备案通知书，csrcCount=2；同日备案情况表仅作监管更新展示，不计数。SEC EDGAR EFTS在12/02—12/07未命中目标表格。"
       ],
       "officialSourceChecks": [
         {
           "source": "HKEX Newly Listed Securities / New Listing Information",
           "dateRange": "2026-12-04",
-          "sourceUpdatedAt": "2026-12-03",
+          "sourceUpdatedAt": "2026-12-07",
           "result": "04/12条目包括带“*”的MICROINTELLIGEN暂定新挂牌、股份合并/并行买卖及债券；无已确认公司IPO首挂。"
         },
         {
           "source": "HKEX AP-only English and Chinese JSON",
-          "dateRange": "2026-12-02 to 2026-12-04",
-          "sourceUpdatedAt": "2026-12-04",
-          "applicantCountPerLanguage": 315,
-          "result": "两种语言原始 app[] 均为315；按申请人首发日期及文件日期检索，无首次 Application Proof。"
+          "dateRange": "2026-12-02 to 2026-12-07",
+          "sourceUpdatedAt": "2026-12-07",
+          "applicantCountPerLanguage": 314,
+          "result": "两种语言原始 app[] 均为314；按申请人首发日期及文件日期检索，12/04无首次 Application Proof。"
         },
         {
           "source": "HKEX AP+PHIP English and Chinese JSON",
-          "dateRange": "2026-12-02 to 2026-12-04",
-          "sourceUpdatedAt": "2026-12-04",
-          "applicantCountPerLanguage": 18,
-          "result": "两种语言原始 app[] 均为18；按申请人首发日期及文件日期检索，无首次 PHIP。"
+          "dateRange": "2026-12-02 to 2026-12-07",
+          "sourceUpdatedAt": "2026-12-07",
+          "applicantCountPerLanguage": 17,
+          "result": "两种语言原始 app[] 均为17；12/04无首次 PHIP。"
         },
         {
           "source": "CSRC overseas securities official JSON",
-          "dateRange": "2026-12-02 to 2026-12-04",
-          "sourceUpdatedAt": "2026-11-27",
-          "result": "未见目标自然日单家公司境外发行上市备案通知书、补充材料公示或备案情况表更新。"
+          "dateRange": "2026-12-02 to 2026-12-07",
+          "sourceUpdatedAt": "2026-12-04",
+          "result": "12/04新增2份单家公司境外发行上市备案通知书，计入csrcCount；同日备案情况表仅作监管更新展示，不计数。"
         },
         {
           "source": "SEC EDGAR EFTS official full-text search",
-          "dateRange": "2026-12-02 to 2026-12-04",
-          "result": "仅命中 VCI Global Ltd 于12/03提交的 F-1/A；官方业务地点为 Kuala Lumpur，非中国内地或香港IPO，未计入。"
+          "dateRange": "2026-12-02 to 2026-12-07",
+          "result": "未命中目标表格。"
         }
       ],
       "pendingVerification": [],
       "coverageStatus": {
         "hkexListings": "verified_current_page",
-        "ap": "verified_feed_as_of_2026-12-04",
-        "phip": "verified_feed_as_of_2026-12-04",
-        "csrc": "official_list_checked",
+        "ap": "verified_feed_as_of_2026-12-07",
+        "phip": "verified_feed_as_of_2026-12-07",
+        "csrc": "official_list_verified",
         "sec": "official_efts_checked"
-      }
+      },
+      "generatedAt": "2026-12-07T09:30:00+08:00"
     }
   },
   "linkMap": {
@@ -80,6 +160,8 @@
     "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
     "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
     "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
-    "SEC EDGAR EFTS 2026-12-02 to 2026-12-04": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-02&enddt=2026-12-04&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"
+    "SEC EDGAR EFTS 2026-12-02 to 2026-12-04": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-02&enddt=2026-12-04&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT",
+    "CSRC 12/04 filing status table": "https://www.csrc.gov.cn/csrc/c106251/c7675082/content.shtml",
+    "SEC EDGAR EFTS 2026-12-02 to 2026-12-07": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-02&enddt=2026-12-07&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"
   }
 }
