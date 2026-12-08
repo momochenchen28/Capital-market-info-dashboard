@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-08T09:30:00+08:00",
+  "dailyReports": {
+    "2026-12-08": {
+      "title": "资本市场快报",
+      "reportType": "briefing",
+      "lastVerifiedAt": "2026-12-08T09:30:00+08:00",
+      "cutoffAt": "2026-12-08T09:30:00+08:00",
+      "backscanRange": {
+        "from": "2026-12-04",
+        "to": "2026-12-08"
+      },
+      "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
+      "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
+      "edition": "09:30早盘快报",
+      "date": "2026-12-08",
+      "subtitle": "港股交易日；暂定新挂牌不计入首挂；AP、PHIP、证监会及SEC均无当日新增可计数事件。",
+      "isTradingDay": true,
+      "metrics": {
+        "hkexNewListings": 0,
+        "apNewCount": 0,
+        "phipCount": 0,
+        "csrcCount": 0,
+        "usChinaIpoCount": 0
+      },
+      "deals": [],
+      "apApplications": [],
+      "regulatoryUpdates": [],
+      "observations": [
+        "12/08为港股交易日。HKEX Newly Listed Securities显示KUXIN（00977）带“*”暂定新挂牌；另有结构性产品。暂定日并非已确认公司IPO首挂，未计入。",
+        "HKEX AP-only中英文JSON均更新至uDate 08/12/2026（313家）；AP+PHIP中英文JSON均为17家。按申请人首发日期及文件日期检索，12/08无首次Application Proof或PHIP首次递交。",
+        "证监会官方境外证券发行结果公示最新目标记录为12/04；12/05—12/08未见新增单家公司《境外发行上市备案通知书》。SEC EDGAR EFTS同期未命中目标表格。"
+      ],
+      "officialSourceChecks": [
+        {
+          "source": "HKEX Newly Listed Securities / New Listing Information",
+          "dateRange": "2026-12-08",
+          "sourceUpdatedAt": "2026-12-07",
+          "result": "KUXIN（00977）带“*”暂定标记，未确认公司IPO首挂；其余当日条目为结构性产品。"
+        },
+        {
+          "source": "HKEX AP-only English and Chinese JSON",
+          "dateRange": "2026-12-05 to 2026-12-08",
+          "sourceUpdatedAt": "2026-12-08",
+          "applicantCountPerLanguage": 313,
+          "result": "两种语言原始 app[] 均为313；按申请人首发日期及文件日期检索，无首次 Application Proof。"
+        },
+        {
+          "source": "HKEX AP+PHIP English and Chinese JSON",
+          "dateRange": "2026-12-05 to 2026-12-08",
+          "sourceUpdatedAt": "2026-12-08",
+          "applicantCountPerLanguage": 17,
+          "result": "两种语言原始 app[] 均为17；12/08无PHIP首次递交。"
+        },
+        {
+          "source": "CSRC overseas securities official JSON",
+          "dateRange": "2026-12-05 to 2026-12-08",
+          "sourceUpdatedAt": "2026-12-04",
+          "result": "官方列表未见目标自然日单家公司备案通知书、补充材料公示或备案情况表更新。"
+        },
+        {
+          "source": "SEC EDGAR EFTS official full-text search",
+          "dateRange": "2026-12-05 to 2026-12-08",
+          "result": "未命中F-1、F-1/A、424B4、8-A12B或EFFECT目标表格。"
+        }
+      ],
+      "pendingVerification": [],
+      "coverageStatus": {
+        "hkexListings": "verified_current_page",
+        "ap": "verified_feed_as_of_2026-12-08",
+        "phip": "verified_feed_as_of_2026-12-08",
+        "csrc": "official_list_checked",
+        "sec": "official_efts_checked"
+      }
+    }
+  },
+  "linkMap": {
+    "HKEX Newly Listed Securities": "https://www.hkex.com.hk/Services/Trading/Securities/Trading-News/Newly-Listed-Securities?sc_lang=en",
+    "HKEX New Listing Information": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+    "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
+    "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
+    "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
+    "SEC EDGAR EFTS 2026-12-05 to 2026-12-08": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-08&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"
+  }
+}
