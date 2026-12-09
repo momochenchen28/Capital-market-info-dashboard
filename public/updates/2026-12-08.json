@@ -1,67 +1,181 @@
 {
-  "generatedAt": "2026-12-08T09:30:00+08:00",
+  "generatedAt": "2026-12-09T09:30:00+08:00",
   "dailyReports": {
     "2026-12-08": {
       "title": "资本市场快报",
       "reportType": "briefing",
-      "lastVerifiedAt": "2026-12-08T09:30:00+08:00",
-      "cutoffAt": "2026-12-08T09:30:00+08:00",
+      "lastVerifiedAt": "2026-12-09T09:30:00+08:00",
+      "cutoffAt": "2026-12-09T09:30:00+08:00",
       "backscanRange": {
         "from": "2026-12-04",
-        "to": "2026-12-08"
+        "to": "2026-12-09"
       },
       "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
       "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
-      "edition": "09:30早盘快报",
+      "edition": "09:30早盘快报（回扫修正）",
       "date": "2026-12-08",
-      "subtitle": "港股交易日；暂定新挂牌不计入首挂；AP、PHIP、证监会及SEC均无当日新增可计数事件。",
+      "subtitle": "港股交易日；回扫确认KUXIN（00977）首挂，并补记1宗香港运营公司SEC F-1/A。",
       "isTradingDay": true,
       "metrics": {
-        "hkexNewListings": 0,
+        "hkexNewListings": 1,
         "apNewCount": 0,
         "phipCount": 0,
         "csrcCount": 0,
-        "usChinaIpoCount": 0
+        "usChinaIpoCount": 1
       },
-      "deals": [],
+      "deals": [
+        {
+          "id": "hefei-kuxin-hkex-20261208",
+          "section": "港股新挂牌",
+          "type": "主板H股首次挂牌",
+          "status": "已于2026-12-08开始买卖；早盘交易进程字段待后续官方行情核验",
+          "eventType": "hkexNewListing",
+          "countInMetrics": true,
+          "company": {
+            "en": "Hefei Kuxin Microelectronics Co., Ltd.",
+            "display": "合肥酷芯微电子股份有限公司（KUXIN，00977）",
+            "stockCode": "00977",
+            "exchange": "香港联交所主板",
+            "listingStructure": "H股首次公开发行"
+          },
+          "business": {
+            "sector": "半导体",
+            "subIndustry": "芯片与微电子",
+            "summary": "以公开招股文件为准。",
+            "source": "HKEX prospectus"
+          },
+          "ipoDetails": {
+            "offerPrice": "HK$131.20／H股",
+            "offerShares": "3,431,850股H股",
+            "hongKongOffer": "343,200股；113,103份有效申请，4,515.73倍认购；6,864份获接纳",
+            "internationalOffer": "3,088,650股；69名承配人，2.08倍认购",
+            "cornerstoneInvestors": "公开招股书及配发结果公告未披露基石投资人",
+            "grossProceeds": "约HK$450.26m",
+            "netProceeds": "约HK$399.07m",
+            "listingDate": "2026-12-08"
+          },
+          "intermediaries": {
+            "roles": "独家保荐人、保荐人兼整体协调人、独家全球协调人及联席账簿管理人/牵头经办人：华泰国际；联席账簿管理人及联席牵头经办人：富途证券、天泽证券、黄河证券、粤商国际、中泰国际。"
+          },
+          "timeline": [
+            {
+              "date": "2026-01-28",
+              "event": "HKEX首次刊发Application Proof；其后该申请失效。"
+            },
+            {
+              "date": "聆讯日期未单列公开",
+              "event": "上市聆讯程序于招股前完成；待官方补充精确日期。"
+            },
+            {
+              "date": "2026-11-30",
+              "event": "刊发招股章程。"
+            },
+            {
+              "date": "2026-12-04",
+              "event": "中国证监会发布境外发行上市及全流通备案通知书（已单独归档）。"
+            },
+            {
+              "date": "2026-12-07",
+              "event": "刊发最终发售价及配发结果公告。"
+            },
+            {
+              "date": "2026-12-08",
+              "event": "H股于香港联交所主板开始买卖。"
+            }
+          ],
+          "links": [
+            "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000009.pdf",
+            "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701496_c.pdf",
+            "https://www.csrc.gov.cn/csrc/c105984/c7675186/content.shtml"
+          ]
+        },
+        {
+          "id": "timwood-sec-f1a-20261208",
+          "section": "美股中港IPO",
+          "type": "F-1/A（拟首次公开发行更新）",
+          "status": "SEC于12/08披露；尚未生效、未上市",
+          "eventType": "usChinaIpo",
+          "countInMetrics": true,
+          "company": {
+            "en": "Timwood Holdings Ltd",
+            "display": "Timwood Holdings Ltd",
+            "exchange": "拟在美国市场上市（待SEC注册生效及交易场所批准）",
+            "listingStructure": "境外控股公司 / 香港运营主体"
+          },
+          "business": {
+            "sector": "物流与运输服务",
+            "subIndustry": "货运与物流",
+            "summary": "SEC EDGAR EFTS发行人元数据列示业务地点为香港九龙长沙湾。",
+            "source": "SEC EDGAR EFTS F-1/A"
+          },
+          "ipoDetails": {
+            "offerPrice": "以最新SEC F-1/A披露为准",
+            "offerShares": "以最新SEC F-1/A披露为准",
+            "hongKongOffer": "不适用（美国拟上市）",
+            "internationalOffer": "以最新SEC F-1/A披露为准",
+            "cornerstoneInvestors": "招股书未披露基石投资人",
+            "listingDate": "待SEC注册生效及交易场所批准"
+          },
+          "intermediaries": {
+            "roles": "以最新SEC F-1/A原文披露为准。"
+          },
+          "timeline": [
+            {
+              "date": "2026-11-25",
+              "event": "SEC此前披露F-1/A注册声明。"
+            },
+            {
+              "date": "2026-12-08",
+              "event": "SEC披露F-1/A更新（accession 0001185185-26-005845）。"
+            },
+            {
+              "date": "待定",
+              "event": "待SEC注册生效及完成发行后开始交易。"
+            }
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/timwoodf1a5120726.htm"
+          ]
+        }
+      ],
       "apApplications": [],
       "regulatoryUpdates": [],
       "observations": [
-        "12/08为港股交易日。HKEX Newly Listed Securities显示KUXIN（00977）带“*”暂定新挂牌；另有结构性产品。暂定日并非已确认公司IPO首挂，未计入。",
-        "HKEX AP-only中英文JSON均更新至uDate 08/12/2026（313家）；AP+PHIP中英文JSON均为17家。按申请人首发日期及文件日期检索，12/08无首次Application Proof或PHIP首次递交。",
-        "证监会官方境外证券发行结果公示最新目标记录为12/04；12/05—12/08未见新增单家公司《境外发行上市备案通知书》。SEC EDGAR EFTS同期未命中目标表格。"
+        "HKEX当日后续页面已确认KUXIN（00977）于12/08新挂牌；以招股书、配发结果公告及新上市资料补齐固定发行信息，行情进程字段留待后续核验。",
+        "HKEX AP-only英中JSON均为uDate 08/12/2026（312家）；AP+PHIP英中JSON均为17家。12/08无首次Application Proof或PHIP首次递交。",
+        "证监会官方境外证券发行列表对12/05—12/08未见新增单家公司备案通知书。SEC EFTS检出Timwood Holdings Ltd于12/08的F-1/A；业务地点为香港九龙长沙湾，计入1宗中港IPO待发行披露。"
       ],
       "officialSourceChecks": [
         {
           "source": "HKEX Newly Listed Securities / New Listing Information",
           "dateRange": "2026-12-08",
-          "sourceUpdatedAt": "2026-12-07",
-          "result": "KUXIN（00977）带“*”暂定标记，未确认公司IPO首挂；其余当日条目为结构性产品。"
+          "sourceUpdatedAt": "2026-12-09",
+          "result": "KUXIN（00977）已确认于12/08开始买卖，计入1宗公司IPO首挂。"
         },
         {
           "source": "HKEX AP-only English and Chinese JSON",
-          "dateRange": "2026-12-05 to 2026-12-08",
+          "dateRange": "2026-12-05 to 2026-12-09",
           "sourceUpdatedAt": "2026-12-08",
-          "applicantCountPerLanguage": 313,
-          "result": "两种语言原始 app[] 均为313；按申请人首发日期及文件日期检索，无首次 Application Proof。"
+          "applicantCountPerLanguage": 312,
+          "result": "两种语言原始 app[] 均为312；无首次 Application Proof。"
         },
         {
           "source": "HKEX AP+PHIP English and Chinese JSON",
-          "dateRange": "2026-12-05 to 2026-12-08",
+          "dateRange": "2026-12-05 to 2026-12-09",
           "sourceUpdatedAt": "2026-12-08",
           "applicantCountPerLanguage": 17,
           "result": "两种语言原始 app[] 均为17；12/08无PHIP首次递交。"
         },
         {
           "source": "CSRC overseas securities official JSON",
-          "dateRange": "2026-12-05 to 2026-12-08",
+          "dateRange": "2026-12-05 to 2026-12-09",
           "sourceUpdatedAt": "2026-12-04",
-          "result": "官方列表未见目标自然日单家公司备案通知书、补充材料公示或备案情况表更新。"
+          "result": "未见目标自然日新增单家公司《境外发行上市备案通知书》。"
         },
         {
           "source": "SEC EDGAR EFTS official full-text search",
-          "dateRange": "2026-12-05 to 2026-12-08",
-          "result": "未命中F-1、F-1/A、424B4、8-A12B或EFFECT目标表格。"
+          "dateRange": "2026-12-05 to 2026-12-09",
+          "result": "命中Timwood Holdings Ltd于12/08的F-1/A；业务地点为香港九龙长沙湾，计入1宗。"
         }
       ],
       "pendingVerification": [],
@@ -80,6 +194,9 @@
     "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
     "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
     "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
-    "SEC EDGAR EFTS 2026-12-05 to 2026-12-08": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-08&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"
+    "SEC EDGAR EFTS 2026-12-05 to 2026-12-09": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-09&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT",
+    "KUXIN prospectus": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000009.pdf",
+    "KUXIN allotment results": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701496_c.pdf",
+    "Timwood Holdings F-1/A": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/timwoodf1a5120726.htm"
   }
 }
