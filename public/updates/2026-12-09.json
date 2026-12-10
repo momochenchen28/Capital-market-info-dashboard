@@ -4,32 +4,81 @@
     "2026-12-09": {
       "title": "资本市场快报",
       "reportType": "briefing",
-      "lastVerifiedAt": "2026-12-09T09:30:00+08:00",
-      "cutoffAt": "2026-12-09T09:30:00+08:00",
+      "lastVerifiedAt": "2026-12-10T09:30:00+08:00",
+      "cutoffAt": "2026-12-10T09:30:00+08:00",
       "backscanRange": {
         "from": "2026-12-04",
-        "to": "2026-12-09"
+        "to": "2026-12-10"
       },
       "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
       "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
       "edition": "09:30早盘快报",
       "date": "2026-12-09",
-      "subtitle": "港股交易日；当日新挂牌条目均为非公司IPO项目，AP、PHIP、证监会及SEC无当日新增可计数事件。",
+      "subtitle": "港股交易日；无公司IPO首挂，AP、PHIP、证监会无当日新增可计数事件；回扫补记1宗香港运营公司SEC F-1/A。",
       "isTradingDay": true,
       "metrics": {
         "hkexNewListings": 0,
         "apNewCount": 0,
         "phipCount": 0,
         "csrcCount": 0,
-        "usChinaIpoCount": 0
+        "usChinaIpoCount": 1
       },
-      "deals": [],
+      "deals": [
+        {
+          "id": "red-wisdom-sec-f1a-20261209",
+          "section": "美股中港IPO",
+          "type": "F-1/A（拟首次公开发行更新）",
+          "status": "SEC于12/09披露；尚未生效、未上市",
+          "eventType": "usChinaIpo",
+          "countInMetrics": true,
+          "company": {
+            "en": "Red Wisdom Creation Limited",
+            "display": "Red Wisdom Creation Limited",
+            "exchange": "拟在美国市场上市（待SEC注册生效及交易场所批准）",
+            "listingStructure": "境外控股公司 / 香港运营主体"
+          },
+          "business": {
+            "sector": "媒体与营销服务",
+            "subIndustry": "多渠道网络（MCN）服务",
+            "summary": "SEC EDGAR EFTS列示业务地点为香港；公开F-1/A载明主要运营主体为Red Wisdom Creation (Hong Kong) Limited。",
+            "source": "SEC EDGAR EFTS F-1/A"
+          },
+          "ipoDetails": {
+            "offerPrice": "预计每股US$4.00–5.00（以最新SEC F-1/A为准）",
+            "offerShares": "6,250,000股A类普通股（以最新SEC F-1/A为准）",
+            "hongKongOffer": "不适用（美国拟上市）",
+            "internationalOffer": "以最新SEC F-1/A披露为准",
+            "cornerstoneInvestors": "招股书未披露基石投资人",
+            "listingDate": "待SEC注册生效及交易场所批准"
+          },
+          "intermediaries": {
+            "roles": "以最新SEC F-1/A原文披露为准。"
+          },
+          "timeline": [
+            {
+              "date": "2026-02-26",
+              "event": "SEC此前公开披露F-1/A注册声明。"
+            },
+            {
+              "date": "2026-12-09",
+              "event": "SEC披露F-1/A更新（accession 0001213900-26-127940）。"
+            },
+            {
+              "date": "待定",
+              "event": "待SEC注册生效及完成发行后开始交易。"
+            }
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
+          ]
+        }
+      ],
       "apApplications": [],
       "regulatoryUpdates": [],
       "observations": [
         "12/09为港股交易日。HKEX Newly Listed Securities仅见阿里健康每手股数变更及两只结构性产品新挂牌，均不属于公司IPO首挂。",
-        "HKEX AP-only英中JSON均为uDate 08/12/2026（312家）；AP+PHIP英中JSON均为17家；当日无首次Application Proof或PHIP首次递交。",
-        "证监会官方境外证券发行列表未见12/09新增单家公司备案通知书；SEC EDGAR EFTS在目标表格中未见12/09新增命中。"
+        "HKEX AP-only英中JSON均为uDate 09/12/2026（311家）；AP+PHIP英中JSON均为17家；当日无首次Application Proof或PHIP首次递交。",
+        "证监会官方境外证券发行列表未见12/09新增单家公司备案通知书；SEC EDGAR EFTS命中Red Wisdom Creation Limited的12/09 F-1/A，业务地点为香港，计入1宗中港IPO待发行披露。"
       ],
       "officialSourceChecks": [
         {
@@ -41,37 +90,38 @@
         {
           "source": "HKEX AP-only English and Chinese JSON",
           "dateRange": "2026-12-09",
-          "sourceUpdatedAt": "2026-12-08",
-          "applicantCountPerLanguage": 312,
-          "result": "两种语言原始 app[] 均为312；无首次 Application Proof。"
+          "sourceUpdatedAt": "2026-12-09",
+          "applicantCountPerLanguage": 311,
+          "result": "两种语言原始 app[] 均为311；无首次 Application Proof。"
         },
         {
           "source": "HKEX AP+PHIP English and Chinese JSON",
           "dateRange": "2026-12-09",
-          "sourceUpdatedAt": "2026-12-08",
+          "sourceUpdatedAt": "2026-12-09",
           "applicantCountPerLanguage": 17,
           "result": "两种语言原始 app[] 均为17；无PHIP首次递交。"
         },
         {
           "source": "CSRC overseas securities official JSON",
-          "dateRange": "2026-12-09",
+          "dateRange": "2026-12-05 to 2026-12-10",
           "sourceUpdatedAt": "2026-12-04",
           "result": "未见目标自然日新增单家公司《境外发行上市备案通知书》。"
         },
         {
           "source": "SEC EDGAR EFTS official full-text search",
-          "dateRange": "2026-12-09",
-          "result": "目标表格未见12/09新增命中。"
+          "dateRange": "2026-12-05 to 2026-12-10",
+          "result": "命中Red Wisdom Creation Limited于12/09的F-1/A；业务地点为香港，计入1宗。"
         }
       ],
       "pendingVerification": [],
       "coverageStatus": {
         "hkexListings": "verified_current_page",
-        "ap": "verified_feed_as_of_2026-12-08",
-        "phip": "verified_feed_as_of_2026-12-08",
+        "ap": "verified_feed_as_of_2026-12-09",
+        "phip": "verified_feed_as_of_2026-12-09",
         "csrc": "official_list_checked",
         "sec": "official_efts_checked"
-      }
+      },
+      "generatedAt": "2026-12-10T09:30:00+08:00"
     }
   },
   "linkMap": {
@@ -80,6 +130,8 @@
     "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
     "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
     "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
-    "SEC EDGAR EFTS 2026-12-05 to 2026-12-09": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-09&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"
+    "SEC EDGAR EFTS 2026-12-05 to 2026-12-09": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-09&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT",
+    "SEC EDGAR EFTS 2026-12-05 to 2026-12-10": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-10&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT",
+    "Red Wisdom Creation F-1/A": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
   }
 }
