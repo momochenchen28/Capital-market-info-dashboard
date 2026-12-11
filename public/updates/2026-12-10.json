@@ -1,35 +1,132 @@
 {
-  "generatedAt": "2026-12-10T09:30:00+08:00",
+  "generatedAt": "2026-12-11T09:30:00+08:00",
   "dailyReports": {
     "2026-12-10": {
       "title": "资本市场快报",
       "reportType": "briefing",
-      "lastVerifiedAt": "2026-12-10T09:30:00+08:00",
-      "cutoffAt": "2026-12-10T09:30:00+08:00",
+      "lastVerifiedAt": "2026-12-11T09:30:00+08:00",
+      "cutoffAt": "2026-12-11T09:30:00+08:00",
       "backscanRange": {
         "from": "2026-12-04",
-        "to": "2026-12-10"
+        "to": "2026-12-11"
       },
       "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
       "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
       "edition": "09:30早盘快报",
       "date": "2026-12-10",
-      "subtitle": "港股交易日；截至早盘核验，未见公司IPO首挂，AP、PHIP、证监会及SEC无当日新增可计数事件。",
+      "subtitle": "港股交易日；无公司IPO首挂、无AP/PHIP或证监会新增；回扫补记2宗中港相关公司SEC F-1/A更新。",
       "isTradingDay": true,
       "metrics": {
         "hkexNewListings": 0,
         "apNewCount": 0,
         "phipCount": 0,
         "csrcCount": 0,
-        "usChinaIpoCount": 0
+        "usChinaIpoCount": 2
       },
-      "deals": [],
+      "deals": [
+        {
+          "id": "red-wisdom-sec-f1a-20261210",
+          "section": "美股中港IPO",
+          "type": "F-1/A（拟首次公开发行更新）",
+          "status": "SEC于12/10披露；尚未生效、未上市",
+          "eventType": "usChinaIpo",
+          "countInMetrics": true,
+          "company": {
+            "en": "Red Wisdom Creation Limited",
+            "display": "Red Wisdom Creation Limited",
+            "exchange": "拟在美国市场上市（待SEC注册生效及交易场所批准）",
+            "listingStructure": "境外控股公司 / 香港运营主体"
+          },
+          "business": {
+            "sector": "媒体与营销服务",
+            "subIndustry": "多渠道网络（MCN）服务",
+            "summary": "SEC EDGAR EFTS列示业务地点为香港；本次为同一注册声明的F-1/A更新。",
+            "source": "SEC EDGAR EFTS F-1/A"
+          },
+          "ipoDetails": {
+            "offerPrice": "以最新SEC F-1/A披露为准",
+            "offerShares": "以最新SEC F-1/A披露为准",
+            "hongKongOffer": "不适用（美国拟上市）",
+            "internationalOffer": "以最新SEC F-1/A披露为准",
+            "cornerstoneInvestors": "不适用/未披露",
+            "listingDate": "待SEC注册生效及交易场所批准"
+          },
+          "intermediaries": {
+            "roles": "以最新SEC F-1/A原文披露为准。"
+          },
+          "timeline": [
+            {
+              "date": "2026-12-09",
+              "event": "SEC此前披露F-1/A注册声明。"
+            },
+            {
+              "date": "2026-12-10",
+              "event": "SEC披露F-1/A更新（accession 0001213900-26-128136）。"
+            },
+            {
+              "date": "待定",
+              "event": "待SEC注册生效及完成发行后开始交易。"
+            }
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/2078532/000121390026128136/ea0250270-11.htm"
+          ]
+        },
+        {
+          "id": "hacker-interstellar-sec-f1a-20261210",
+          "section": "美股中港IPO",
+          "type": "F-1/A（拟首次公开发行更新）",
+          "status": "SEC于12/10披露；尚未生效、未上市",
+          "eventType": "usChinaIpo",
+          "countInMetrics": true,
+          "company": {
+            "en": "Hacker Interstellar Inc.",
+            "display": "Hacker Interstellar Inc.",
+            "exchange": "拟在美国市场上市（待SEC注册生效及交易场所批准）",
+            "listingStructure": "开曼群岛控股公司 / 香港及中国内地相关运营"
+          },
+          "business": {
+            "sector": "互联网与软件服务",
+            "subIndustry": "AI语音及社交网络",
+            "summary": "SEC EDGAR EFTS列示业务地点为北京；其公开F-1/A为首次公开发行注册声明更新。",
+            "source": "SEC EDGAR EFTS F-1/A"
+          },
+          "ipoDetails": {
+            "offerPrice": "以最新SEC F-1/A披露为准",
+            "offerShares": "以最新SEC F-1/A披露为准",
+            "hongKongOffer": "不适用（美国拟上市）",
+            "internationalOffer": "以最新SEC F-1/A披露为准",
+            "cornerstoneInvestors": "不适用/未披露",
+            "listingDate": "待SEC注册生效及交易场所批准"
+          },
+          "intermediaries": {
+            "roles": "以最新SEC F-1/A原文披露为准。"
+          },
+          "timeline": [
+            {
+              "date": "2026-02-13",
+              "event": "SEC首次公开F-1注册声明。"
+            },
+            {
+              "date": "2026-12-10",
+              "event": "SEC披露F-1/A更新（accession 0001213900-26-128116）。"
+            },
+            {
+              "date": "待定",
+              "event": "待SEC注册生效及完成发行后开始交易。"
+            }
+          ],
+          "links": [
+            "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/ea0243202-22.htm"
+          ]
+        }
+      ],
       "apApplications": [],
       "regulatoryUpdates": [],
       "observations": [
-        "12/10为港股交易日。HKEX Newly Listed Securities当前页面最新已生效条目截至12/09；12/11预列项目均以*标注，未提前计入，12/10未见公司IPO首挂。",
+        "12/10为港股交易日。HKEX Newly Listed Securities于12/10更新；12/10未见公司IPO首挂，12/11预列条目均为带*的权利、每手股数变更、结构性产品或票据，未提前计入。",
         "HKEX AP-only英中JSON均为uDate 09/12/2026（311家）；AP+PHIP英中JSON均为17家；12/10无首次Application Proof或PHIP首次递交。",
-        "证监会官方境外证券发行列表未见12/10新增单家公司备案通知书；SEC EDGAR EFTS在目标表格中未见12/10新增命中。"
+        "证监会官方境外证券发行列表未见12/10新增单家公司备案通知书；SEC EDGAR EFTS检出Red Wisdom Creation Limited及Hacker Interstellar Inc.于12/10的F-1/A，均作为中港相关IPO待发行更新各计1宗。"
       ],
       "officialSourceChecks": [
         {
@@ -60,8 +157,8 @@
         },
         {
           "source": "SEC EDGAR EFTS official full-text search",
-          "dateRange": "2026-12-05 to 2026-12-10",
-          "result": "目标表格未见12/10新增命中；12/08及12/09命中已分别按实际自然日归档。"
+          "dateRange": "2026-12-05 to 2026-12-11",
+          "result": "12/10命中Red Wisdom Creation Limited及Hacker Interstellar Inc.的F-1/A；两者分别按实际自然日归档并计入2宗。424B4及EFFECT无命中；8-A12B命中均非中国/香港公司IPO。"
         }
       ],
       "pendingVerification": [],
@@ -80,6 +177,9 @@
     "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
     "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
     "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
-    "SEC EDGAR EFTS 2026-12-05 to 2026-12-10": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-10&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"
+    "SEC EDGAR EFTS 2026-12-05 to 2026-12-10": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-10&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT",
+    "SEC EDGAR EFTS 2026-12-05 to 2026-12-11": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-05&enddt=2026-12-11&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT",
+    "Red Wisdom Creation F-1/A 2026-12-10": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026128136/ea0250270-11.htm",
+    "Hacker Interstellar F-1/A 2026-12-10": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/ea0243202-22.htm"
   }
 }
