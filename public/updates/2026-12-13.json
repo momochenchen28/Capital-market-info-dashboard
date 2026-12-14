@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-14T09:30:00+08:00",
+  "dailyReports": {
+    "2026-12-13": {
+      "title": "资本市场快报",
+      "reportType": "briefing",
+      "lastVerifiedAt": "2026-12-14T09:30:00+08:00",
+      "cutoffAt": "2026-12-14T09:30:00+08:00",
+      "backscanRange": {
+        "from": "2026-12-11",
+        "to": "2026-12-14"
+      },
+      "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
+      "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
+      "edition": "09:30早盘快报",
+      "date": "2026-12-13",
+      "subtitle": "非港股交易日；港交所披露一则非计数的上市申请终止公告；未见其他可计数事件。",
+      "isTradingDay": false,
+      "metrics": {
+        "hkexNewListings": 0,
+        "apNewCount": 0,
+        "phipCount": 0,
+        "csrcCount": 0,
+        "usChinaIpoCount": 0
+      },
+      "deals": [],
+      "apApplications": [
+        {
+          "id": "fosun-adgenvax-ap-termination-20261213",
+          "section": "港股上市申请",
+          "eventType": "apUpdate",
+          "countInMetrics": false,
+          "status": "A / Active",
+          "documentType": "OC Announcement - Termination",
+          "company": {
+            "en": "Fosun Adgenvax (Chengdu) Biopharmaceutical Co., Ltd.",
+            "display": "Fosun Adgenvax (Chengdu) Biopharmaceutical Co., Ltd."
+          },
+          "publishedAt": "2026-12-13",
+          "source": "HKEX AP-only English JSON",
+          "url": "https://www1.hkexnews.hk/ncms/ccs/hk/listedco/listconews/sehk/2026/108682/documents/sehk26121300006.pdf"
+        }
+      ],
+      "regulatoryUpdates": [],
+      "observations": [
+        "12/13为非港股交易日。HKEX AP-only英中JSON均更新至uDate 13/12/2026（311家）；Fosun Adgenvax (Chengdu) Biopharmaceutical Co., Ltd.披露OC终止公告，非首次AP更新，不计入apNewCount。",
+        "HKEX AP+PHIP英中JSON均为17家；未见12/13 PHIP首次递交。",
+        "证监会官方列表无12/13新增单家公司备案通知书；SEC EDGAR EFTS于12/12—12/14无目标表格命中。"
+      ],
+      "officialSourceChecks": [
+        {
+          "source": "HKEX Newly Listed Securities / New Listing Information",
+          "dateRange": "2026-12-13",
+          "sourceUpdatedAt": "2026-12-14",
+          "result": "非交易日；当前官方页面未列示12/13公司IPO首挂。"
+        },
+        {
+          "source": "HKEX AP-only English and Chinese JSON",
+          "dateRange": "2026-12-13",
+          "sourceUpdatedAt": "2026-12-13",
+          "applicantCountPerLanguage": 311,
+          "result": "两种语言原始 app[] 均为311；Fosun Adgenvax一项终止OC公告，非首次AP，不计入apNewCount。"
+        },
+        {
+          "source": "HKEX AP+PHIP English and Chinese JSON",
+          "dateRange": "2026-12-13",
+          "sourceUpdatedAt": "2026-12-13",
+          "applicantCountPerLanguage": 17,
+          "result": "两种语言原始 app[] 均为17；无PHIP首次递交。"
+        },
+        {
+          "source": "CSRC overseas securities official JSON",
+          "dateRange": "2026-12-13",
+          "sourceUpdatedAt": "2026-12-11",
+          "result": "未见12/13新增单家公司《境外发行上市备案通知书》。"
+        },
+        {
+          "source": "SEC EDGAR EFTS official full-text search",
+          "dateRange": "2026-12-12 to 2026-12-14",
+          "result": "未命中F-1/F-1/A、424B4、8-A12B或EFFECT。"
+        }
+      ],
+      "pendingVerification": [],
+      "coverageStatus": {
+        "hkexListings": "verified_current_page",
+        "ap": "verified_feed_as_of_2026-12-13",
+        "phip": "verified_feed_as_of_2026-12-13",
+        "csrc": "official_list_verified",
+        "sec": "official_efts_checked"
+      }
+    }
+  },
+  "linkMap": {
+    "HKEX Newly Listed Securities": "https://www.hkex.com.hk/Services/Trading/Securities/Trading-News/Newly-Listed-Securities?sc_lang=en",
+    "HKEX New Listing Information": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+    "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
+    "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
+    "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
+    "SEC EDGAR EFTS 2026-12-12 to 2026-12-14": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-12&enddt=2026-12-14&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"
+  }
+}
