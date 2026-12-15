@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-12-15T09:30:00+08:00",
+  "dailyReports": {
+    "2026-12-15": {
+      "title": "资本市场快报",
+      "reportType": "briefing",
+      "lastVerifiedAt": "2026-12-15T09:30:00+08:00",
+      "cutoffAt": "2026-12-15T09:30:00+08:00",
+      "backscanRange": {
+        "from": "2026-12-14",
+        "to": "2026-12-15"
+      },
+      "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
+      "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
+      "edition": "09:30早盘快报",
+      "date": "2026-12-15",
+      "subtitle": "港股交易日；截至早盘未见已确认公司IPO首挂、AP/PHIP或证监会新增可计数事件。",
+      "isTradingDay": true,
+      "metrics": {
+        "hkexNewListings": 0,
+        "apNewCount": 0,
+        "phipCount": 0,
+        "csrcCount": 0,
+        "usChinaIpoCount": 0
+      },
+      "deals": [],
+      "apApplications": [],
+      "regulatoryUpdates": [],
+      "observations": [
+        "12/15为港股交易日；HKEX Newly Listed Securities列示TANBOER（02437）为12/15的拟定（*）新上市，早盘未将未确认首挂预先计入；同页其余当日项目为股份合并或供股权利交易。",
+        "HKEX AP-only英文JSON于12/15更新，307家申请人；AP+PHIP英文JSON同日更新，18家申请人；均未见12/15首次Application Proof或PHIP首次递交。",
+        "证监会境外证券发行官方列表最新自然日更新仍为12/14备案情况表（监管更新、不计数），12/15未见新增单家公司《境外发行上市备案通知书》。SEC EDGAR EFTS在12/14—12/15命中1份F-1/A（UC Automotive Holdings Inc.），其主营加拿大二手车业务，不属中国/香港IPO。"
+      ],
+      "officialSourceChecks": [
+        {
+          "source": "HKEX Newly Listed Securities / New Listing Information",
+          "dateRange": "2026-12-15",
+          "sourceUpdatedAt": "2026-12-14",
+          "result": "页面列示TANBOER（02437）为12/15拟定（*）新上市；截至早盘未确认公司IPO首挂，未预先计入。"
+        },
+        {
+          "source": "HKEX AP-only English JSON",
+          "dateRange": "2026-12-15",
+          "sourceUpdatedAt": "2026-12-15",
+          "applicantCount": 307,
+          "result": "原始 app[] 为307；无12/15首次 Application Proof。"
+        },
+        {
+          "source": "HKEX AP+PHIP English JSON",
+          "dateRange": "2026-12-15",
+          "sourceUpdatedAt": "2026-12-15",
+          "applicantCount": 18,
+          "result": "原始 app[] 为18；无12/15 PHIP首次递交。"
+        },
+        {
+          "source": "CSRC overseas securities official JSON",
+          "dateRange": "2026-12-14 to 2026-12-15",
+          "sourceUpdatedAt": "2026-12-14",
+          "result": "最新为12/14备案情况表；12/15未见新增单家公司《境外发行上市备案通知书》。"
+        },
+        {
+          "source": "SEC EDGAR EFTS official full-text search",
+          "dateRange": "2026-12-14 to 2026-12-15",
+          "result": "1份F-1/A命中：UC Automotive Holdings Inc.（加拿大业务），不属中国/香港IPO；无可计数事件。"
+        }
+      ],
+      "pendingVerification": [],
+      "coverageStatus": {
+        "hkexListings": "verified_current_page_tentative_listing_excluded",
+        "ap": "verified_feed_as_of_2026-12-15",
+        "phip": "verified_feed_as_of_2026-12-15",
+        "csrc": "official_list_verified",
+        "sec": "official_efts_checked"
+      }
+    }
+  },
+  "linkMap": {
+    "HKEX Newly Listed Securities": "https://www.hkex.com.hk/Services/Trading/Securities/Trading-News/Newly-Listed-Securities?sc_lang=en",
+    "HKEX New Listing Information": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+    "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
+    "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
+    "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
+    "SEC EDGAR EFTS 2026-12-14 to 2026-12-15": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-14&enddt=2026-12-15&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT",
+    "SEC UC Automotive F-1/A": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026129209/ea0297040-07.htm"
+  }
+}
