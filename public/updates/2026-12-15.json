@@ -1,86 +1,46 @@
 {
-  "generatedAt": "2026-12-15T09:30:00+08:00",
+  "generatedAt": "2026-12-16T09:30:00+08:00",
   "dailyReports": {
     "2026-12-15": {
       "title": "资本市场快报",
       "reportType": "briefing",
-      "lastVerifiedAt": "2026-12-15T09:30:00+08:00",
+      "lastVerifiedAt": "2026-12-16T09:30:00+08:00",
       "cutoffAt": "2026-12-15T09:30:00+08:00",
-      "backscanRange": {
-        "from": "2026-12-14",
-        "to": "2026-12-15"
-      },
+      "backscanRange": {"from":"2026-12-14","to":"2026-12-16"},
       "statusNote": "按官方发布自然日归档；无新增事件不创建占位公司卡。",
       "archiveNotice": "AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。",
-      "edition": "09:30早盘快报",
+      "edition": "09:30早盘快报（回扫修正）",
       "date": "2026-12-15",
-      "subtitle": "港股交易日；截至早盘未见已确认公司IPO首挂、AP/PHIP或证监会新增可计数事件。",
+      "subtitle": "港股交易日；HKEX随后确认TANBOER（02437）当日首挂，已补齐发行固定信息。",
       "isTradingDay": true,
-      "metrics": {
-        "hkexNewListings": 0,
-        "apNewCount": 0,
-        "phipCount": 0,
-        "csrcCount": 0,
-        "usChinaIpoCount": 0
-      },
-      "deals": [],
-      "apApplications": [],
-      "regulatoryUpdates": [],
-      "observations": [
-        "12/15为港股交易日；HKEX Newly Listed Securities列示TANBOER（02437）为12/15的拟定（*）新上市，早盘未将未确认首挂预先计入；同页其余当日项目为股份合并或供股权利交易。",
-        "HKEX AP-only英文JSON于12/15更新，307家申请人；AP+PHIP英文JSON同日更新，18家申请人；均未见12/15首次Application Proof或PHIP首次递交。",
-        "证监会境外证券发行官方列表最新自然日更新仍为12/14备案情况表（监管更新、不计数），12/15未见新增单家公司《境外发行上市备案通知书》。SEC EDGAR EFTS在12/14—12/15命中1份F-1/A（UC Automotive Holdings Inc.），其主营加拿大二手车业务，不属中国/香港IPO。"
+      "metrics": {"hkexNewListings":1,"apNewCount":0,"phipCount":0,"csrcCount":0,"usChinaIpoCount":0},
+      "deals": [{
+        "id":"tanboer-hkex-20261215","section":"港股新挂牌","type":"主板H股首次挂牌","status":"已于2026-12-15开始买卖；开盘价、收盘价及涨跌幅等交易进程字段待后续官方行情核验","eventType":"hkexNewListing","countInMetrics":true,
+        "company":{"en":"Tanboer Group Co., Ltd.","display":"坦博尔集团股份有限公司（TANBOER，02437）","stockCode":"02437","exchange":"香港联交所主板","listingStructure":"H股首次公开发行"},
+        "business":{"sector":"服装与消费品","subIndustry":"羽绒服及服饰","summary":"以公开招股文件为准。","source":"HKEX prospectus"},
+        "ipoDetails":{"offerPrice":"HK$11.00／H股","offerShares":"55,768,000股H股（超额配股权行使前）","hongKongOffer":"5,577,000股；37,011份有效申请、6,599份成功申请，293.80倍认购","internationalOffer":"50,191,000股；58名承配人，1.98倍认购","cornerstoneInvestors":"Qingzhou GT Limited（10,465,000股）、Nova Kerry Inc.（7,125,000股）、泰康人寿保险有限责任公司（2,137,500股）；合计19,727,500股","grossProceeds":"约HK$613.4m","netProceeds":"约HK$551.2m","listingDate":"2026-12-15"},
+        "intermediaries":{"roles":"独家保荐人、独家整体协调人、联席全球协调人及联席账簿管理人/牵头经办人：中金香港证券；联席全球协调人、联席账簿管理人及联席牵头经办人：农银国际、中国银河国际；其他联席账簿管理人/牵头经办人包括富途、中泰国际、百惠、BOCI、老虎证券、uSMART及银涛证券。"},
+        "timeline":[
+          {"date":"2026-04-29","event":"HKEX刊发Application Proof。"},
+          {"date":"2026-05-27","event":"中国证监会发布境外发行上市及全流通备案通知书（国合函〔2026〕1225号）。"},
+          {"date":"聆讯日期未单列公开","event":"上市聆讯程序于招股前完成；待官方补充精确日期。"},
+          {"date":"2026-12-07","event":"刊发招股章程。"},
+          {"date":"2026-12-14","event":"刊发最终发售价及配发结果公告。"},
+          {"date":"2026-12-15","event":"H股于香港联交所主板开始买卖。"}
+        ],
+        "links":["https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120700014.pdf","https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401234.pdf","https://www.csrc.gov.cn/csrc/c105984/c7637393/content.shtml"]
+      }],
+      "apApplications":[],"regulatoryUpdates":[],
+      "observations":["HKEX当前两周新上市页面已确认TANBOER（02437）于12/15新挂牌；此前早盘的拟定状态现已按实际日期回扫更正。","HKEX AP-only英文JSON于12/16更新，306家申请人；AP+PHIP英文JSON同日更新，17家申请人；12/15无首次Application Proof或PHIP首次递交。","证监会境外证券发行官方列表最新为12/14备案情况表（监管更新、不计数）；SEC EDGAR EFTS对12/15—12/16的目标表单检索无命中。"],
+      "officialSourceChecks":[
+        {"source":"HKEX Newly Listed Securities / New Listing Information","dateRange":"2026-12-15","sourceUpdatedAt":"2026-12-15","result":"TANBOER（02437）已确认于12/15新挂牌，计入1宗公司IPO首挂。"},
+        {"source":"HKEX AP-only English JSON","dateRange":"2026-12-15 to 2026-12-16","sourceUpdatedAt":"2026-12-16","applicantCount":306,"result":"原始 app[] 为306；无该期间首次 Application Proof。"},
+        {"source":"HKEX AP+PHIP English JSON","dateRange":"2026-12-15 to 2026-12-16","sourceUpdatedAt":"2026-12-16","applicantCount":17,"result":"原始 app[] 为17；无该期间PHIP首次递交。"},
+        {"source":"CSRC overseas securities official JSON","dateRange":"2026-12-15 to 2026-12-16","sourceUpdatedAt":"2026-12-14","result":"最新为12/14备案情况表；无新增单家公司《境外发行上市备案通知书》。"},
+        {"source":"SEC EDGAR EFTS official full-text search","dateRange":"2026-12-15 to 2026-12-16","result":"目标表单检索无命中。"}
       ],
-      "officialSourceChecks": [
-        {
-          "source": "HKEX Newly Listed Securities / New Listing Information",
-          "dateRange": "2026-12-15",
-          "sourceUpdatedAt": "2026-12-14",
-          "result": "页面列示TANBOER（02437）为12/15拟定（*）新上市；截至早盘未确认公司IPO首挂，未预先计入。"
-        },
-        {
-          "source": "HKEX AP-only English JSON",
-          "dateRange": "2026-12-15",
-          "sourceUpdatedAt": "2026-12-15",
-          "applicantCount": 307,
-          "result": "原始 app[] 为307；无12/15首次 Application Proof。"
-        },
-        {
-          "source": "HKEX AP+PHIP English JSON",
-          "dateRange": "2026-12-15",
-          "sourceUpdatedAt": "2026-12-15",
-          "applicantCount": 18,
-          "result": "原始 app[] 为18；无12/15 PHIP首次递交。"
-        },
-        {
-          "source": "CSRC overseas securities official JSON",
-          "dateRange": "2026-12-14 to 2026-12-15",
-          "sourceUpdatedAt": "2026-12-14",
-          "result": "最新为12/14备案情况表；12/15未见新增单家公司《境外发行上市备案通知书》。"
-        },
-        {
-          "source": "SEC EDGAR EFTS official full-text search",
-          "dateRange": "2026-12-14 to 2026-12-15",
-          "result": "1份F-1/A命中：UC Automotive Holdings Inc.（加拿大业务），不属中国/香港IPO；无可计数事件。"
-        }
-      ],
-      "pendingVerification": [],
-      "coverageStatus": {
-        "hkexListings": "verified_current_page_tentative_listing_excluded",
-        "ap": "verified_feed_as_of_2026-12-15",
-        "phip": "verified_feed_as_of_2026-12-15",
-        "csrc": "official_list_verified",
-        "sec": "official_efts_checked"
-      }
+      "pendingVerification":[],"coverageStatus":{"hkexListings":"verified_current_page","ap":"verified_feed_as_of_2026-12-16","phip":"verified_feed_as_of_2026-12-16","csrc":"official_list_verified","sec":"official_efts_checked"}
     }
   },
-  "linkMap": {
-    "HKEX Newly Listed Securities": "https://www.hkex.com.hk/Services/Trading/Securities/Trading-News/Newly-Listed-Securities?sc_lang=en",
-    "HKEX New Listing Information": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
-    "HKEX AP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json",
-    "HKEX AP/PHIP structured JSON": "https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json",
-    "CSRC Overseas Securities JSON": "https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1",
-    "SEC EDGAR EFTS 2026-12-14 to 2026-12-15": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-14&enddt=2026-12-15&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT",
-    "SEC UC Automotive F-1/A": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026129209/ea0297040-07.htm"
-  }
+  "linkMap":{"HKEX Newly Listed Securities":"https://www.hkex.com.hk/Services/Trading/Securities/Trading-News/Newly-Listed-Securities?sc_lang=en","HKEX New Listing Information":"https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en","HKEX AP structured JSON":"https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json","HKEX AP/PHIP structured JSON":"https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json","CSRC Overseas Securities JSON":"https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1","SEC EDGAR EFTS 2026-12-15 to 2026-12-16":"https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-15&enddt=2026-12-16&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT","TANBOER prospectus":"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120700014.pdf","TANBOER allotment results":"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401234.pdf","TANBOER CSRC filing notice":"https://www.csrc.gov.cn/csrc/c105984/c7637393/content.shtml"}
 }
