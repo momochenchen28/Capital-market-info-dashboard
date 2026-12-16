@@ -1,0 +1,18 @@
+{
+  "generatedAt":"2026-12-16T09:30:00+08:00",
+  "dailyReports":{"2026-12-16":{
+    "title":"资本市场快报","reportType":"briefing","lastVerifiedAt":"2026-12-16T09:30:00+08:00","cutoffAt":"2026-12-16T09:30:00+08:00",
+    "backscanRange":{"from":"2026-12-15","to":"2026-12-16"},"statusNote":"按官方发布自然日归档；无新增事件不创建占位公司卡。","archiveNotice":"AP 与 PHIP 均使用 apApplications[]，以 status/documentType 区分；metrics 与可计数明细严格一致。","edition":"09:30早盘快报","date":"2026-12-16","subtitle":"港股交易日；截至早盘未见已确认公司IPO首挂、AP/PHIP、证监会或中港美股IPO新增可计数事件。","isTradingDay":true,
+    "metrics":{"hkexNewListings":0,"apNewCount":0,"phipCount":0,"csrcCount":0,"usChinaIpoCount":0},"deals":[],"apApplications":[],"regulatoryUpdates":[],
+    "observations":["12/16为港股交易日；HKEX Newly Listed Securities列示JPJ TCM（07682）为12/16拟定（*）新上市，早盘未将未确认首挂预先计入；同页其他当日项目为股份合并。","HKEX AP-only英文JSON于12/16更新，306家申请人；AP+PHIP英文JSON同日更新，17家申请人；均未见12/15—12/16首次Application Proof或PHIP首次递交。","证监会境外证券发行官方列表最新自然日更新仍为12/14备案情况表（监管更新、不计数），未见12/15—12/16新增单家公司《境外发行上市备案通知书》。SEC EDGAR EFTS对12/15—12/16目标表单检索无命中。"],
+    "officialSourceChecks":[
+      {"source":"HKEX Newly Listed Securities / New Listing Information","dateRange":"2026-12-16","sourceUpdatedAt":"2026-12-15","result":"页面列示JPJ TCM（07682）为12/16拟定（*）新上市；截至早盘未确认公司IPO首挂，未预先计入。"},
+      {"source":"HKEX AP-only English JSON","dateRange":"2026-12-15 to 2026-12-16","sourceUpdatedAt":"2026-12-16","applicantCount":306,"result":"原始 app[] 为306；无首次 Application Proof。"},
+      {"source":"HKEX AP+PHIP English JSON","dateRange":"2026-12-15 to 2026-12-16","sourceUpdatedAt":"2026-12-16","applicantCount":17,"result":"原始 app[] 为17；无PHIP首次递交。"},
+      {"source":"CSRC overseas securities official JSON","dateRange":"2026-12-15 to 2026-12-16","sourceUpdatedAt":"2026-12-14","result":"最新为12/14备案情况表；无新增单家公司《境外发行上市备案通知书》。"},
+      {"source":"SEC EDGAR EFTS official full-text search","dateRange":"2026-12-15 to 2026-12-16","result":"目标表单检索无命中。"}
+    ],
+    "pendingVerification":[],"coverageStatus":{"hkexListings":"verified_current_page_tentative_listing_excluded","ap":"verified_feed_as_of_2026-12-16","phip":"verified_feed_as_of_2026-12-16","csrc":"official_list_verified","sec":"official_efts_checked"}
+  }},
+  "linkMap":{"HKEX Newly Listed Securities":"https://www.hkex.com.hk/Services/Trading/Securities/Trading-News/Newly-Listed-Securities?sc_lang=en","HKEX New Listing Information":"https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en","HKEX AP structured JSON":"https://www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_e.json","HKEX AP/PHIP structured JSON":"https://www1.hkexnews.hk/ncms/json/eds/appactive_appphip_sehk_e.json","CSRC Overseas Securities JSON":"https://www.csrc.gov.cn/searchList/8f3f0d4be56b4f8aa8183b3234b88ede?_isAgg=true&_isJson=true&_pageSize=100&_template=index&page=1","SEC EDGAR EFTS 2026-12-15 to 2026-12-16":"https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-15&enddt=2026-12-16&forms=F-1%2CF-1%2FA%2C424B4%2C8-A12B%2CEFFECT"}
+}
